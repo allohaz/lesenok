@@ -1,5 +1,12 @@
 package com.vocab.app
 
+import androidx.compose.material.icons.filled.Menu
+import androidx.compose.material.icons.filled.Create
+import androidx.compose.material.icons.filled.PlayArrow
+import androidx.compose.material.icons.filled.Search
+import androidx.compose.material.icons.filled.DateRange
+import androidx.compose.material.icons.filled.Star
+import androidx.compose.material.icons.filled.CheckCircle
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
@@ -107,13 +114,13 @@ fun AchCard(a: Ach) {
                 "⭐" -> androidx.compose.foundation.Image(androidx.compose.ui.res.painterResource(resIdOf("xp_coin")), null, Modifier.size(30.dp).graphicsLayer { alpha = ga })
                 else -> {
                     val vec = when (a.icon) {
-                        "🎯" -> androidx.compose.material.icons.Icons.Filled.CheckCircle
-                        "📚" -> androidx.compose.material.icons.Icons.Filled.List
-                        "🏆" -> androidx.compose.material.icons.Icons.Filled.Star
-                        "🏃" -> androidx.compose.material.icons.Icons.Filled.DateRange
-                        "👁" -> androidx.compose.material.icons.Icons.Filled.Search
-                        "⚡" -> androidx.compose.material.icons.Icons.Filled.PlayArrow
-                        else -> androidx.compose.material.icons.Icons.Filled.Create
+                        "🎯" -> Icons.Filled.CheckCircle
+                        "📚" -> Icons.Filled.Menu
+                        "🏆" -> Icons.Filled.Star
+                        "🏃" -> Icons.Filled.DateRange
+                        "👁" -> Icons.Filled.Search
+                        "⚡" -> Icons.Filled.PlayArrow
+                        else -> Icons.Filled.Create
                     }
                     androidx.compose.material3.Icon(vec, null, tint = Color(0xFF4A2A12), modifier = Modifier.size(26.dp).graphicsLayer { alpha = ga })
                 }
